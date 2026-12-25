@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Memory</h1>
+      <p>
+        Willkommen beim Informatik-Memory! Gib deinen Namen ein, wähle die
+        Kartenanzahl und finde alle Paare mit möglichst wenigen Runden.
+      </p>
+    </header>
+
+    <main>
+      <form id="formular">
+        <label for="name">Name: </label>
+        <input type="text" name="name" id="name" required />
+        <label for="anzahl"
+          >Kartenanzahl: <span id="anzahl-wert">16</span></label
+        >
+        <input
+          type="range"
+          id="anzahl"
+          name="anzahl"
+          min="12"
+          max="20"
+          step="2"
+          value="16"
+        />
+        <button type="submit">Spiel Starten</button>
+      </form>
+
+      <p id="spielstand"></p>
+      <section id="spielfeld"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

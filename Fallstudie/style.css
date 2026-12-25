@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  margin: 20px;
+}
+
+#formular {
+  margin-bottom: 15px;
+}
+
+#formular input,
+#formular button {
+  padding: 8px;
+  font-size: 16px;
+}
+
+#formular button {
+  background-color: #4f8cff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#spielstand {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#spielfeld {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.karte {
+  height: 120px;
+  background-color: #39445c;
+  color: white;
+  font-size: 32px;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.karte img {
+  width: 100%;
+  height: 100%;
+}
+
+.karte:disabled {
+  outline: 3px solid green;
+  cursor: default;
+}
