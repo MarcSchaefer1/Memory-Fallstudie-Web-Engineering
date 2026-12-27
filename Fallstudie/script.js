@@ -62,7 +62,7 @@ formular.addEventListener("submit", function (event) {
   ersteKarte = null;
   sperre = false;
 
-  spielstand.textContent = spielerName + " – Runden: " + runden;
+  spielstand.textContent = spielerName + " - Runden: " + runden;
   spielfeld.innerHTML = "";
 
   // Karten erzeugen
@@ -94,7 +94,7 @@ formular.addEventListener("submit", function (event) {
 
       // Zweite Karte: eine Runde zählt
       runden = runden + 1;
-      spielstand.textContent = spielerName + " – Runden: " + runden;
+      spielstand.textContent = spielerName + " - Runden: " + runden;
 
       if (ersteKarte.bild == geklickt.bild) {
         // Paar gefunden
